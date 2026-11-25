@@ -10,6 +10,7 @@ At an input of 2, `2 + 2` and `2 × 2` both give **4**. In the PAT example, a mi
 | --- | --- | --- |
 | Checked integer steps and bounded retries | `python -B demo.py --json` | Supported add-then-multiply instructions; host-owned release. |
 | Connector selection and repair preview | `python -I -S -B domains/connector/demo.py` | Four supplied mappings, explicit selection rule and a fixed MockServer-to-WireMock subset; read-only. |
+| Fixed-order repair pairs (optional candidate) | [Command and persistent grant](domains/connector/REPAIR_PAIR.md) | Try supplied patch a, then b if needed; at most two durable checks, no model calls, preview only. |
 | Bounded composition and accepted lessons | `python -I -S -B domains/composition/demo.py` | Four-example integer plans; explicit host acceptance, checked reuse, reopening and rollback. |
 | Read-only receipt inspection | `python -I -S -B examples/receipt_inspector/demo.py` | Exact lookups in bounded supplied captures; returns original evidence without rechecking or authorizing it. |
 | Geometry reconstruction | `python -I -S -B preview/verify.py` | The supplied bracket measurements and listed alternatives. |

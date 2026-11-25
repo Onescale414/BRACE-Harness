@@ -1,0 +1,21 @@
+{
+  "candidateDate": "2026-11-21",
+  "ledgerOrigin": "Unmodified host-owned durable two-check ledger; SHA-256 pinned by pair_support.py.",
+  "license": "MIT (repository LICENSE)",
+  "publicAuthor": "Onescale414",
+  "runtimeOrigin": "Fixed a-then-b traversal qualified on supplied connector repair pairs; local dependency paths, profile binding, cached receipt checksums and persistent reopening added for this optional entry.",
+  "schema": "brace-fixed-repair-pair-candidate-provenance-v1",
+  "scope": "Preview only, no model calls, no lesson storage or patch application. Checksums are corruption detection under trusted host storage, not signatures.",
+  "sha256": {
+    "cli.py": "5443d689a509412221a9716184e5695686a78efadd9229aad926e3cbf7c51117",
+    "fixtures/repair-pair-example.json": "53305789cafe3a8d63214d0cdc9283694629bcc3a7410d4bf008b8cd2c6fd2f1",
+    "pair_check.py": "cf6798622ff0f5c6afb22044c97fc88cb5ce775c6d8fe0b2fda1a7ac300f911f",
+    "pair_ledger.py": "4e05a8dd84018812ab9a9342a1465fd2bbdf6fe86ccca8ecb515cc0e37f02b7a",
+    "pair_policy.py": "8030c3bb62642787c51ee0799f94e662837d9d1f37208bea2b266ddcf83e4450",
+    "pair_support.py": "66618e3bf0f844ff8388f7b2e4a16b1fd2806a37ee76e8489c6dd25d8b2ddd8e",
+    "repair_pair.py": "0f081dd9bea88ef194792cf674505a296f60fa32cdf06b1c0bd0598e6934a4da",
+    "test_repair_pair.py": "187b3b7cbec48a7902afe296913547e5de794b2fefe4fd938317b59507ad98e3"
+  },
+  "status": "isolated candidate; not activated or published",
+  "verifierOrigin": "Existing wiremock_audit.py, wiremock_preview.py and vendor/tv4c.py remain byte-identical to connector provenance.json."
+}

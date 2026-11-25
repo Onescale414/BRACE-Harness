@@ -1,0 +1,27 @@
+{
+  "baseSourceSHA256": "f297c8438e84d45786b96dd871d6120511ad4f8e0a94b865c88ecd77f8d48823",
+  "baseTargetSHA256": "0c6ab7ae34ca3ec6a637bc1d7935b3fe3dca0b2786917b3a3d6b7882cb9f065e",
+  "currentSourceSHA256": "f297c8438e84d45786b96dd871d6120511ad4f8e0a94b865c88ecd77f8d48823",
+  "currentTargetSHA256": "0c6ab7ae34ca3ec6a637bc1d7935b3fe3dca0b2786917b3a3d6b7882cb9f065e",
+  "id": "do002",
+  "options": {
+    "a": [
+      {
+        "old": "/BirchFoundry/83",
+        "op": "replace",
+        "path": "/request/urlPath",
+        "value": "/BirchFoundry/000038"
+      }
+    ],
+    "b": [
+      {
+        "old": "/BirchFoundry/83",
+        "op": "replace",
+        "path": "/request/urlPath",
+        "value": "/BirchFoundry/000083"
+      }
+    ]
+  },
+  "source": "{\"serverSettings\":{\"mockServerMatchExactCase\":\"true\",\"mockServerVersion\":\"8.0.0\",\"wireMockVersion\":\"3.13.2\"},\"source\":{\"httpRequest\":{\"method\":\"GET\",\"path\":\"/BirchFoundry/000083\"},\"httpResponse\":{\"body\":\"Birch object loaded.\",\"delay\":{\"timeUnit\":\"MILLISECONDS\",\"value\":8303},\"headers\":{\"Content-Type\":[\"text/plain; charset=utf-8\"]},\"statusCode\":200}},\"text\":\"Translate this mapping.\"}",
+  "target": "{\"request\":{\"method\":\"GET\",\"urlPath\":\"/BirchFoundry/83\"},\"response\":{\"body\":\"Birch object loaded.\",\"fixedDelayMilliseconds\":8303,\"headers\":{\"Content-Type\":\"text/plain; charset=utf-8\"},\"status\":200}}"
+}

@@ -7,6 +7,11 @@ to the supplied mapping.
 
 ## Try it
 
+An optional candidate profile checks **two supplied repair patches** in fixed
+a-then-b order with a persistent two-check grant. See
+[repair pairs, reopening and rollback](REPAIR_PAIR.md). The positional command
+and four-source selection contract documented below retain their existing behavior.
+
 From the repository root:
 
 ```sh
