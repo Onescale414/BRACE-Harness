@@ -1,0 +1,7 @@
+{
+  "purpose": "Packaged runtime hash subset; not a full research completion record",
+  "sourceManifestSHA256": "7ec2d724518c973d60459b03cd70083c30a357cfc259f8bc27383a0238496ab2",
+  "fileSHA256": {
+    "coverage.py": "2e2e4330b051002a71c4fe4dc8f8d9e85151a45b9423ae356184bb8afd807b0b"
+  }
+}

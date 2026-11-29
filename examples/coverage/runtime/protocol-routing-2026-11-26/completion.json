@@ -1,0 +1,8 @@
+{
+  "purpose": "Packaged runtime hash subset; not a full research completion record",
+  "sourceManifestSHA256": "beeb7359e2470dae6a345d50e827b059ff361ea7a6dfc19a9af3a8337e2a57eb",
+  "fileSHA256": {
+    "host.py": "5343269615df169464284267fc5530a972fe20001dc9102fcdf5193f53cebbe5",
+    "planner.py": "d20775c2fdd5c1c37ee7ae73a7d01525b0695060dc17a8b8dbe779e2eaa504b8"
+  }
+}

@@ -15,3 +15,6 @@ domains/composition/lesson_archive.py -text whitespace=blank-at-eol,blank-at-eof
 domains/composition/lesson_store.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 domains/composition/contradiction_checker.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 domains/composition/contradiction_gate.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve the qualified coverage package and its exact-byte manifests.
+examples/coverage/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

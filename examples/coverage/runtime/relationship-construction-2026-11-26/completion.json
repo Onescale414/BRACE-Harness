@@ -1,0 +1,9 @@
+{
+  "purpose": "Packaged runtime hash subset; not a full research completion record",
+  "sourceManifestSHA256": "af8941065f74598b64c346c71704abeb1fea8d3e55df5c2e3bf6bd7c88f343ed",
+  "fileSHA256": {
+    "constructor.py": "6355bdc321f68b68f660dd1a12a94ec712d1d8e83e97378f42e4deb0d3912366",
+    "experiment.py": "018134b420cc1bc9bf4705be8e1701bb8a51873b521f75cf6154ec5585c4bbe1",
+    "projection.py": "337c7060640f18917948745af714d626431fa4a355803dfa500aba8a8173c605"
+  }
+}

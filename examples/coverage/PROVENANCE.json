@@ -1,0 +1,79 @@
+{
+  "qualifiedEntry": "optional-scoped-challenger-v1",
+  "selection": "all_recorded_evidence_coverage",
+  "runtimeEdits": [],
+  "copiedSources": {
+    "runtime/bounded-exception-challenger-2026-11-28/challenger.py": {
+      "source": "bounded-exception-challenger-2026-11-28/challenger.py",
+      "sha256": "d79df5ce4f9c06eaada07e014ca6dea7e31f4c3f92a0135972ab5e4c347c940e",
+      "role": "runtime"
+    },
+    "runtime/bounded-exception-challenger-2026-11-28/test_challenger.py": {
+      "source": "bounded-exception-challenger-2026-11-28/test_challenger.py",
+      "sha256": "e60ed77fcb6cb5f9d1118102393a8fda589e33a51e813d75ddd42f9f109f603f",
+      "role": "example-or-test"
+    },
+    "runtime/challenger-entry-2026-11-28/entry.py": {
+      "source": "challenger-entry-2026-11-28/entry.py",
+      "sha256": "83913d7b8954b12ed468f25c8161da1fc7756a43a95e10f0345a450d7a100a3d",
+      "role": "runtime"
+    },
+    "runtime/challenger-entry-2026-11-28/example_client.py": {
+      "source": "challenger-entry-2026-11-28/example_client.py",
+      "sha256": "892761d8de28ec50c8e76918f33704af32307e41a0e11bd50f94e288fb97adbb",
+      "role": "example-or-test"
+    },
+    "runtime/challenger-entry-2026-11-28/test_entry.py": {
+      "source": "challenger-entry-2026-11-28/test_entry.py",
+      "sha256": "f2f6c6c17f2b9568c4976a4313a7924dceed074dbb1d59824d926edfb25ab36d",
+      "role": "example-or-test"
+    },
+    "runtime/endpoint-coverage-2026-11-28/coverage.py": {
+      "source": "endpoint-coverage-2026-11-28/coverage.py",
+      "sha256": "2e2e4330b051002a71c4fe4dc8f8d9e85151a45b9423ae356184bb8afd807b0b",
+      "role": "runtime"
+    },
+    "runtime/evidence-coverage-2026-11-28/selection.py": {
+      "source": "evidence-coverage-2026-11-28/selection.py",
+      "sha256": "4a5da2885da83e8c0794cfe6fa0159c21182f8bd52375c1d09788a5fdc4d060e",
+      "role": "runtime"
+    },
+    "runtime/protocol-routing-2026-11-26/host.py": {
+      "source": "protocol-routing-2026-11-26/host.py",
+      "sha256": "5343269615df169464284267fc5530a972fe20001dc9102fcdf5193f53cebbe5",
+      "role": "runtime"
+    },
+    "runtime/protocol-routing-2026-11-26/planner.py": {
+      "source": "protocol-routing-2026-11-26/planner.py",
+      "sha256": "d20775c2fdd5c1c37ee7ae73a7d01525b0695060dc17a8b8dbe779e2eaa504b8",
+      "role": "runtime"
+    },
+    "runtime/relationship-construction-2026-11-26/constructor.py": {
+      "source": "relationship-construction-2026-11-26/constructor.py",
+      "sha256": "6355bdc321f68b68f660dd1a12a94ec712d1d8e83e97378f42e4deb0d3912366",
+      "role": "runtime"
+    },
+    "runtime/relationship-construction-2026-11-26/experiment.py": {
+      "source": "relationship-construction-2026-11-26/experiment.py",
+      "sha256": "018134b420cc1bc9bf4705be8e1701bb8a51873b521f75cf6154ec5585c4bbe1",
+      "role": "runtime"
+    },
+    "runtime/relationship-construction-2026-11-26/projection.py": {
+      "source": "relationship-construction-2026-11-26/projection.py",
+      "sha256": "337c7060640f18917948745af714d626431fa4a355803dfa500aba8a8173c605",
+      "role": "runtime"
+    },
+    "runtime/relationship-reuse-2026-11-26/episode.py": {
+      "source": "relationship-reuse-2026-11-26/episode.py",
+      "sha256": "66c37743d11eb6e70b107ea227e8c51143d22580abe38853f83ddf59de5b44e4",
+      "role": "runtime"
+    },
+    "runtime/shaped-memory-2026-11-27/memory.py": {
+      "source": "shaped-memory-2026-11-27/memory.py",
+      "sha256": "5d6e11380564d7062f80f4cc1eedf1c67f5cca68ab0f60cb017ba5ce34b2596c",
+      "role": "runtime"
+    }
+  },
+  "licenseSHA256": "debe9b50657a482ffd2201adb56c36c506a98ccbca13e503e8928529efbfc6ba",
+  "qualifiedCompletionSHA256": "b6fcc7cce67c112386f0b39ac57e80e789c1fa454076a19ca7e5f8f8108fa73d"
+}

@@ -1,6 +1,6 @@
 # BRACE
 
-BRACE provides small, domain-specific verifiers for developers who need checked computations and repair previews. Each domain declares its supported inputs, acceptance rules and work limits. It returns a checked result or an explicit refusal. Direct code handles work the contract already determines; the integer harness also accepts proposals from an AI or another program.
+BRACE provides small, domain-specific verifiers for developers who need checked computations and repair previews. Each domain declares its supported inputs, acceptance rules and work limits. It returns a checked result or an explicit refusal. Direct code handles work the contract already determines; the integer harness also accepts proposals from an AI or another program. Optional research examples label predictions separately; a conditional prediction is not a checked fact.
 
 At an input of 2, `2 + 2` and `2 × 2` both give **4**. In the PAT example, a mislabeled lesson proposes addition when the instruction calls for multiplication. A check on the final number alone would pass. BRACE records `different-operation` and withholds the answer. [Run the PAT example](#try-pat-as-a-proposer)
 
@@ -13,10 +13,11 @@ At an input of 2, `2 + 2` and `2 × 2` both give **4**. In the PAT example, a mi
 | Fixed-order repair pairs (optional candidate) | [Command and persistent grant](domains/connector/REPAIR_PAIR.md) | Try supplied patch a, then b if needed; at most two durable checks, no model calls, preview only. |
 | Bounded composition and accepted lessons | `python -I -S -B domains/composition/demo.py` | Four-example integer plans; explicit host acceptance, checked reuse, reopening and rollback. |
 | Read-only receipt inspection | `python -I -S -B examples/receipt_inspector/demo.py` | Exact lookups in bounded supplied captures; returns original evidence without rechecking or authorizing it. |
+| Coverage-based observations (optional research example) | `python -I -S -B examples/coverage/demo.py` | Finite arithmetic rule family; two shared checks per in-process grant, observed or conditional answers. |
 | Geometry reconstruction | `python -I -S -B preview/verify.py` | The supplied bracket measurements and listed alternatives. |
 | Learned local rules and informative observations | [Research replay commands](research/domain-induction/README.md#reproduce) | Finite hypothesis families; reports include errors when the true rule is missing. |
 
-The first five commands run offline with Python 3.12 or later and the standard
+The first six commands run offline with Python 3.12 or later and the standard
 library. No model download or account is required. Research replays also document
 their own assumptions and budgets; they are not a general reasoning guarantee.
 
@@ -53,6 +54,30 @@ returns original request/receipt text with source identity and event positions.
 Scan is the default; cache and index options are explicit. Unsupported captures
 receive a structured refusal. This is a read-only evidence viewer, not another
 checker or a lesson-acceptance path.
+
+## Ask for observations under a fixed budget
+
+The optional [coverage example](examples/coverage/README.md) constructs a small
+family of arithmetic rules from supplied examples and chooses additional readings
+using coverage of all recorded evidence. From the repository root, run:
+
+```text
+python -I -S -B examples/coverage/demo.py
+```
+
+Six questions share two checks across one in-process host grant. Replies keep
+observed values separate from conditional predictions and unresolved answers.
+The demo uses synthetic observations, runs offline, and changes no installed
+harness. Creating another object or rerunning it creates a new grant; the budget
+is not persisted across restarts.
+
+The rule family can miss a real exception and return a wrong conditional
+prediction. This example does not establish general domain learning or turn
+inferred rules into accepted lessons. Its README details the limits and includes
+commands for 32 controls and package integrity verification. The package is
+published unchanged from its qualified snapshot; its internal "local release
+candidate" and "not ... published update" wording describes that earlier rehearsal.
+The separate disagreement-first experiment is not included.
 
 ## From conversation to checked arithmetic
 
