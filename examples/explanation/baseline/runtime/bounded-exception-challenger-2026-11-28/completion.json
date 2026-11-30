@@ -1,0 +1,7 @@
+{
+  "purpose": "Packaged runtime hash subset; not a full research completion record",
+  "sourceManifestSHA256": "c29c8f4f2daedca11f24c54e107d4f85c40313540299c564cf18ab45ad0a28b5",
+  "fileSHA256": {
+    "challenger.py": "d79df5ce4f9c06eaada07e014ca6dea7e31f4c3f92a0135972ab5e4c347c940e"
+  }
+}

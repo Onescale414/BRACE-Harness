@@ -1,0 +1,8 @@
+{
+  "purpose": "Packaged host/planner hash subset; not a full research freeze record",
+  "sourceManifestSHA256": "3f0f6c5eace9c5260025d063df5e1fd1681b8fbdf9c184e03032e8f0f333e142",
+  "fileSHA256": {
+    "host.py": "5343269615df169464284267fc5530a972fe20001dc9102fcdf5193f53cebbe5",
+    "planner.py": "d20775c2fdd5c1c37ee7ae73a7d01525b0695060dc17a8b8dbe779e2eaa504b8"
+  }
+}

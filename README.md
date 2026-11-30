@@ -14,10 +14,11 @@ At an input of 2, `2 + 2` and `2 × 2` both give **4**. In the PAT example, a mi
 | Bounded composition and accepted lessons | `python -I -S -B domains/composition/demo.py` | Four-example integer plans; explicit host acceptance, checked reuse, reopening and rollback. |
 | Read-only receipt inspection | `python -I -S -B examples/receipt_inspector/demo.py` | Exact lookups in bounded supplied captures; returns original evidence without rechecking or authorizing it. |
 | Coverage-based observations (optional research example) | `python -I -S -B examples/coverage/demo.py` | Finite arithmetic rule family; two shared checks per in-process grant, observed or conditional answers. |
+| Unresolved-answer explanations (optional research example) | `python -I -S -B examples/explanation/demo.py` | Shows remaining rule disagreements or exhausted checks; same coverage policy and shared limits. |
 | Geometry reconstruction | `python -I -S -B preview/verify.py` | The supplied bracket measurements and listed alternatives. |
 | Learned local rules and informative observations | [Research replay commands](research/domain-induction/README.md#reproduce) | Finite hypothesis families; reports include errors when the true rule is missing. |
 
-The first six commands run offline with Python 3.12 or later and the standard
+The first seven commands run offline with Python 3.12 or later and the standard
 library. No model download or account is required. Research replays also document
 their own assumptions and budgets; they are not a general reasoning guarantee.
 
@@ -78,6 +79,33 @@ commands for 32 controls and package integrity verification. The package is
 published unchanged from its qualified snapshot; its internal "local release
 candidate" and "not ... published update" wording describes that earlier rehearsal.
 The separate disagreement-first experiment is not included.
+
+## Explain an unresolved answer
+
+The optional [explanation example](examples/explanation/README.md) adds a bounded
+explanation to the current coverage entry. From the repository root, run:
+
+```text
+python -I -S -B examples/explanation/demo.py
+```
+
+Two remaining rules predict **-5 and -6** at the question, but agree at every
+remaining eligible observation. BRACE leaves the answer unresolved and records
+the pair, its predictions and those observation locations in the bound evidence.
+Other examples show exhausted checks and ordinary resolved answers. A new reading
+could reject both rules; the explanation is specific to that pair, and omitted
+rules remain possible. Conditional predictions are not observed facts.
+
+The observation policy and limits are unchanged: six questions share two checks
+and at most 20,000 logical work units per in-process grant. The diagnostic spends
+work but no observation checks. It is not a new sensor, a persistent lesson store
+or a guarantee against unseen exceptions. Rerunning creates a new grant.
+
+The example README includes the public interface, 51 controls and an integrity
+command. Its internal candidate/not-published wording records the earlier local
+qualification; these exact package bytes are now available here. The reserved-check
+experiment is not included. Running this optional example changes no installed
+harness or existing default.
 
 ## From conversation to checked arithmetic
 
